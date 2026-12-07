@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist-test/",
+    "rootDir": ".",
+    "module": "commonjs",
+    "target": "es2020",
+    "lib": ["es2020", "dom"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["src/client.ts", "src/prompts.ts", "test/**/*.ts"]
+}

@@ -1,0 +1,198 @@
+:root {
+	--nc-bg: var(--joplin-background-color, #ffffff);
+	--nc-fg: var(--joplin-color, #222222);
+	--nc-muted: var(--joplin-color-faded, #666666);
+	--nc-border: var(--joplin-divider-color, #dddddd);
+	--nc-surface: var(--joplin-raised-background-color, #f6f7f9);
+	--nc-accent: var(--joplin-url-color, #2563eb);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background: var(--nc-bg);
+	color: var(--nc-fg);
+	font-family: var(--joplin-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+	font-size: 13px;
+	line-height: 1.45;
+}
+
+.nc-root {
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+	padding: 10px;
+	gap: 8px;
+}
+
+.nc-header {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid var(--nc-border);
+}
+
+.nc-title-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 6px;
+}
+
+.nc-title {
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.nc-badge {
+	font-size: 11px;
+	color: var(--nc-muted);
+	border: 1px solid var(--nc-border);
+	border-radius: 4px;
+	padding: 1px 6px;
+}
+
+.nc-note-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	color: var(--nc-muted);
+}
+
+.nc-note-title {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	flex: 1;
+}
+
+.nc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.nc-btn {
+	background: var(--nc-surface);
+	color: var(--nc-fg);
+	border: 1px solid var(--nc-border);
+	border-radius: 4px;
+	padding: 4px 8px;
+	font-size: 12px;
+	cursor: pointer;
+}
+
+.nc-btn:hover:not(:disabled) {
+	border-color: var(--nc-accent);
+}
+
+.nc-btn-primary {
+	background: var(--nc-accent);
+	color: #ffffff;
+	border-color: var(--nc-accent);
+}
+
+.nc-btn:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
+
+.nc-messages {
+	flex: 1;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding-right: 2px;
+}
+
+.nc-empty {
+	color: var(--nc-muted);
+	font-size: 12px;
+	padding: 10px;
+	background: var(--nc-surface);
+	border: 1px solid var(--nc-border);
+	border-radius: 6px;
+}
+
+.nc-msg {
+	padding: 8px 10px;
+	border-radius: 6px;
+	border: 1px solid var(--nc-border);
+	background: var(--nc-surface);
+}
+
+.nc-msg-user {
+	background: transparent;
+}
+
+.nc-msg-error {
+	border-color: #dc2626;
+	color: #dc2626;
+}
+
+.nc-msg-role {
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--nc-muted);
+	margin-bottom: 4px;
+	display: flex;
+	justify-content: space-between;
+	gap: 6px;
+}
+
+.nc-msg-body {
+	white-space: pre-wrap;
+	word-break: break-word;
+	font-family: inherit;
+	margin: 0;
+}
+
+.nc-msg-tools {
+	display: flex;
+	gap: 6px;
+	margin-top: 6px;
+	padding-top: 6px;
+	border-top: 1px solid var(--nc-border);
+}
+
+.nc-composer {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding-top: 8px;
+	border-top: 1px solid var(--nc-border);
+}
+
+.nc-input {
+	width: 100%;
+	min-height: 62px;
+	max-height: 160px;
+	resize: vertical;
+	padding: 6px 8px;
+	border: 1px solid var(--nc-border);
+	border-radius: 4px;
+	background: var(--nc-bg);
+	color: var(--nc-fg);
+	font-family: inherit;
+	font-size: 13px;
+}
+
+.nc-composer-bar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 6px;
+}
+
+.nc-status {
+	font-size: 11px;
+	color: var(--nc-muted);
+}

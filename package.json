@@ -1,0 +1,52 @@
+{
+  "name": "joplin-plugin-nodecode",
+  "version": "0.1.0",
+  "description": "Nodecode Cyber v1 AI assistant for Joplin: side-panel note chat, security and code review, selection transforms, and summarization over a memory-only Zero Data Retention API.",
+  "keywords": [
+    "joplin-plugin",
+    "nodecode",
+    "cyber-v1",
+    "ai",
+    "llm",
+    "security",
+    "privacy",
+    "zdr",
+    "markdown"
+  ],
+  "homepage": "https://nodecode.ai/cyber",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodecode-ai/joplin-plugin-nodecode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nodecode-ai/joplin-plugin-nodecode/issues"
+  },
+  "author": "Foresight Labs <hi@nodecode.ai> (https://nodecode.ai/)",
+  "license": "MIT",
+  "files": [
+    "publish/ai.nodecode.joplin.jpl",
+    "publish/ai.nodecode.joplin.json",
+    "README.md",
+    "PRIVACY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
+    "prepare": "npm run dist",
+    "typecheck": "tsc --noEmit",
+    "test": "rm -rf dist-test && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "verify": "node scripts/verify-plugin.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "chalk": "^4.1.2",
+    "copy-webpack-plugin": "^12.0.2",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.4.5",
+    "tar": "^6.2.1",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.7.2",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^5.1.4"
+  }
+}
