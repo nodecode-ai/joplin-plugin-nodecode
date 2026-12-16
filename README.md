@@ -39,7 +39,7 @@ Security researchers, penetration testers, and developers keep engagement notes,
 - [Nodecode Cyber v1](https://nodecode.ai/cyber) - model card and benchmarks
 - [Cyber v1 API Documentation](https://nodecode.ai/docs/cyber) - endpoints, wire formats, and examples
 - [Zero Data Retention](https://nodecode.ai/zero-data-retention) - memory-only ZDR architecture
-- [Pricing](https://nodecode.ai/docs/pricing) - token rates and weekend discounts
+- [Pricing](https://nodecode.ai/docs/pricing) - token rates and billing
 - [Nodecode CLI](https://nodecode.ai/docs/install) - terminal coding and security agent
 - [Privacy Policy](https://nodecode.ai/privacy)
 
